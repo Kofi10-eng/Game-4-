@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Category Rush</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="app">
+    <section id="home" class="screen active hero">
+      <div class="pill">⚡ Multiplayer word battle</div>
+      <h1>Category<br>Rush</h1>
+      <p>Think fast. Score big.</p>
+      <div class="card">
+        <label>Your name</label>
+        <input id="nameInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Enter your name" />
+        <button id="createBtn" class="primary">Create room</button>
+        <button id="joinBtn" class="secondary">Join room</button>
+        <input id="codeInput" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" placeholder="Room code" maxlength="4" />
+        <div id="homeMsg" class="msg"></div>
+      </div>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="top card">
+        <div>
+          <span class="label">Room code</span>
+          <h2 id="roomCode">----</h2>
+          <button id="copyBtn" class="secondary small">Copy code</button>
+        </div>
+        <div class="hostControls">
+          <button id="startBtn" class="primary">Start round</button>
+          <button id="endBtn" class="danger">End game</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card letterCard">
+          <span class="label">Random letter</span>
+          <div id="letter" class="letter">?</div>
+          <p>Used letters: <strong id="usedLetters">none</strong></p>
+        </div>
+        <div class="card">
+          <span class="label">Round status</span>
+          <h3 id="statusText">Start when everyone has joined</h3>
+          <div id="rushBox" class="rushBox">--</div>
+        </div>
+      </div>
+
+      <div class="card answers">
+        <span class="label">Your answers</span>
+        <h3>Fill all 4 categories</h3>
+        <span class="autosave">Auto-saves</span>
+        <input data-cat="name" class="answer" placeholder="👤 Name" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />
+        <input data-cat="animal" class="answer" placeholder="🦁 Animal" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />
+        <input data-cat="place" class="answer" placeholder="🌍 Place" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />
+        <input data-cat="object" class="answer" placeholder="📦 Object" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" />
+        <button id="rushBtn" class="rush">RUSH!</button>
+      </div>
+
+      <div class="card">
+        <span class="label">Players</span>
+        <div id="players"></div>
+      </div>
+
+      <div class="card">
+        <span class="label">Results</span>
+        <div id="results"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="challengeModal" class="modal hidden">
+    <div class="modalCard">
+      <h2>⚠️ Challenge</h2>
+      <p id="challengeText"></p>
+      <div id="challengeVotes"></div>
+      <button id="voteCount" class="primary">Count it</button>
+      <button id="voteReject" class="danger">Reject</button>
+      <button id="closeChallenge" class="secondary">Close</button>
+      <div id="challengeMsg" class="msg"></div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

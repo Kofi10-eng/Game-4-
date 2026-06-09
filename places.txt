@@ -1,0 +1,99 @@
+frankfurt
+frankfurt am main
+spain
+ghana
+germany
+france
+london
+manchester
+colchester
+bexleyheath
+accra
+kumasi
+lagos
+abuja
+gaborone
+gauteng
+gujarat
+greater accra
+ashanti region
+ontario
+quebec
+california
+essex
+gabasawa
+nigeria
+england
+scotland
+wales
+ireland
+united kingdom
+united states
+canada
+brazil
+china
+india
+japan
+south africa
+kenya
+uganda
+rwanda
+tanzania
+morocco
+egypt
+italy
+rome
+milan
+paris
+lyon
+berlin
+munich
+hamburg
+madrid
+barcelona
+valencia
+lisbon
+porto
+amsterdam
+rotterdam
+brussels
+antwerp
+zurich
+geneva
+vienna
+prague
+warsaw
+krakow
+budapest
+athens
+istanbul
+dubai
+doha
+riyadh
+jeddah
+mumbai
+delhi
+kolkata
+beijing
+shanghai
+tokyo
+osaka
+seoul
+busan
+sydney
+melbourne
+auckland
+new york
+los angeles
+chicago
+houston
+atlanta
+miami
+boston
+washington
+mexico city
+bogota
+lima
+santiago
+buenos aires
+caracas
